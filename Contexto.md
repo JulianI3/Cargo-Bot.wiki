@@ -4,3 +4,7 @@
 - Proponer una alternativa sustentable para usuarios de silla de ruedas.
 - Desarrollar el prototipo de un brazo robótico dirigido de forma remota.
 - Ensayar la eficiencia del prototipo en un entorno controlado.
+# Alcance
+Dirigido a personas a usuarios de silla de rueda y/o personas con movilidad reducida; que enfrenten desafíos en su vida diaria.
+# Roadmap
+![Roadmap](https://github.com/JulianI3/Cargo-Bot/assets/133937650/118f0f09-a6b1-446a-a253-749a62a305f1)
