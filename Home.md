@@ -11,5 +11,8 @@ Taller de Ingeniería Electrónica, grupo 6(1), profesor Jhonny Cubides.
 El uso de espacios no adaptados para la diversidad de necesidades motrices puede ser un gran obstáculo en el día a día para los usuarios de silla de ruedas. Como parte del diseño de herramientas para la accesibilidad y autonomía de dichos individuos, en este trabajo se propone un brazo robótico integrable que facilite el acceso a distintos niveles de altitud y amplitud, y que pueda ser controlado desde un dispositivo telefónico.
 
 ## Póster
+![POSTERCARGOBOT_DIAZ_ARIAS_page-0001](https://github.com/JulianI3/Cargo-Bot/assets/133937650/1cc271f1-dc20-4c98-ba02-c83501106de7)
 
-##
+## Banner
+
+## Video
