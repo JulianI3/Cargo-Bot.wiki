@@ -12,4 +12,3 @@ Dirigido a personas a usuarios de silla de rueda y/o personas con movilidad redu
 # Roadmap
 ![Roadmap](https://github.com/JulianI3/Cargo-Bot/assets/133937650/118f0f09-a6b1-446a-a253-749a62a305f1)
 
-#
