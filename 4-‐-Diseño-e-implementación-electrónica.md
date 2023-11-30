@@ -1,3 +1,9 @@
+# Simulador
+Se empleo el simulador de _Wokwi_ para manipular las conexiones de la tarjeta de desarrollo con los servomotores y a si mismo la programación de la tarjeta.
+
+![Wokwi](https://github.com/JulianI3/Cargo-Bot/assets/147116006/29bb4804-b079-4d4f-bfb2-41242d1cf530)
+_En sus comienzos el proyecto estaba siendo desarrollado en C++_
+
 # Diseños con la tecnología a usar
 
 # Diseño PCB en KiCad
