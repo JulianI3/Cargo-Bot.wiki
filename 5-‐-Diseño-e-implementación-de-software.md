@@ -36,11 +36,11 @@ b = 1400
 ### Función posicion
 
 ```python
-def posicion(servo, angulo, nombre):     # Ajusta el cálculo del duty cycle para que esté en el rango 0-65535
-    duty = int(m * angulo + b)           # Calcula el modulo duty, en relación al grado deseado
-    duty = max(0, min(duty, 65535))      # Asegura que el duty cycle esté en el rango permitido
-    servo.duty_u16(duty)                 # Configura el "duty cycle" del servo
-    print(angulo, nombre)                # Imprime el grado de movimiento y el servomotor que está actuando
+def posicion(servo, angulo, nombre):     # Ajusta el duty para que esté en el rango 0-65535
+    duty = int(m * angulo + b)           # Calcula el duty, en relación al grado deseado
+    duty = max(0, min(duty, 65535))      # Asegura que el duty esté en el rango permitido
+    servo.duty_u16(duty)                 # Configura el duty para el servo
+    print(angulo, nombre)                # Imprime el grado y el servomotor 
 ```
 
 ## Probar servomotores
