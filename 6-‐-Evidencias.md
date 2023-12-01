@@ -12,6 +12,11 @@ Se evidencio que las piezas que se realización en corte laser no contaban con l
 <img src="https://github.com/JulianI3/Cargo-Bot/assets/147116006/5148d6c0-89cc-4e08-9e77-726074f065ed" width="25%">
 
 # Movimiento del dispositivo
+El dispositivo pudo moverse bien al principio.
+
+https://github.com/JulianI3/Cargo-Bot/assets/133937650/9934129e-aadf-4f5c-a177-1f598b79ee61
+
+
 
 ## Funcionamiento de tarjeta de desarrollo
 Se presentaron algunos inconvenientes, debido a que pareciera que está confunde pines.
