@@ -17,7 +17,7 @@ Se evidencio que las piezas que se realización en corte laser no contaban con l
 Se presentaron algunos inconvenientes, debido a que pareciera que está confunde pines.
 
 ## Servomotores dañados
-Debido a una mala manipulación de los servomotores, algunos se dañaron y a su movimiento se hace de manera impresisa. Además, algunos no responden de la misma manera que los otros.
+Debido a una mala manipulación de los servomotores, algunos se dañaron y a su movimiento se hace de manera imprecisa. Además, algunos no responden de la misma manera que los otros.
 
 ## [Error en el funcionamiento del dispositivo](https://youtu.be/518V_MfIwdE).
 
