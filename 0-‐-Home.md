@@ -17,3 +17,5 @@ El uso de espacios no adaptados para la diversidad de necesidades motrices puede
 ![Banner horizontal cargobot](https://github.com/JulianI3/Cargo-Bot/assets/133937650/2ed8593d-2174-40c9-a9da-6a93d93fdf2e)
 
 ## Video
+El video de presentación del proyecto se encuentra disponible en la plataforma de Youtube, el siguiente link dará acceso al video:
+https://www.youtube.com/watch?v=_-l3DX1zvy0
