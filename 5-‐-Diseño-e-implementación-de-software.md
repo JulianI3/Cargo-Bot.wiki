@@ -59,4 +59,6 @@ for i in range(35,1,-1):                 # Bucle de movimiento entre 360° y 0°
 _Dependiendo el servomotor su rango de acción se vera afectado_.
 
 # Implementación de interfaz node-red
+![node-red-nodes](https://github.com/JulianI3/Cargo-Bot/assets/133937650/637148d3-231e-4bb9-9b7c-5c0ff572da52)
+![node-red-dashboard](https://github.com/JulianI3/Cargo-Bot/assets/133937650/3d83bba4-18ec-4374-879f-e558b385c9e4)
 [flows-cargobot.json](https://github.com/JulianI3/Cargo-Bot/files/13520768/flows-cargobot.json)
