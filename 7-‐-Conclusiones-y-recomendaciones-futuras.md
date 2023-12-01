@@ -1,5 +1,5 @@
 # Conclusiones
-
+A través de este proyecto, hemos adquirido diversos conocimientos, como lo son el manejo de servomotores, la programación de tarjetas de desarrollo, la modificación de STL(CAD) para adaptarlos a un conjunto de piezas de corte láser y de impresión 3D, entre otros aspectos relacionados con el desarrollo del proyecto. Además, hemos generado nuevas y mejores herramientas para la realización de proyectos y especialmente aquellos en grupo. Así mismo, también hecho desarrollado aún más nuestras habilidades en la solución de problemas y fortalecido nuestra resiliencia.
 
 # Recomendaciones para trabajos futuros
 - []:
