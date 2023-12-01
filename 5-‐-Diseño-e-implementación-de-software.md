@@ -56,9 +56,16 @@ for i in range(35,1,-1):                 # Bucle de movimiento entre 360° y 0°
     posicion(servo2, 5*i, 'servo0')
     sleep(0.05)                        
 ```
-_Dependiendo el servomotor su rango de acción se vera afectado_.
+_Dependiendo el servomotor su rango de acción se verá afectado_.
 
 # Implementación de interfaz node-red
-![node-red-nodes](https://github.com/JulianI3/Cargo-Bot/assets/133937650/637148d3-231e-4bb9-9b7c-5c0ff572da52)
+
+Para la interfaz de usuario se pensó en un control con dos joysticks y un botón.
 ![node-red-dashboard](https://github.com/JulianI3/Cargo-Bot/assets/133937650/3d83bba4-18ec-4374-879f-e558b385c9e4)
+El joystick izquierdo manipula la rotación del brazo de derecha a izquierda, y la extensión de este hacia adelante o hacia atrás. El joystick derecho manipula la elevación del brazo hacia arriba o hacia abajo. El botón indica a la garra que se abra o se cierre.
+![node-red-nodes](https://github.com/JulianI3/Cargo-Bot/assets/133937650/637148d3-231e-4bb9-9b7c-5c0ff572da52)
+El nodo del joystick obtiene entre otros un valor en grados de 0 a 360, este era convertido para que el dato enviado fuera un ángulo dentro del rango comprendido por los servomotores.
+
+A continuación está el archivo JSON de los flows de este proyecto.
+
 [flows-cargobot.json](https://github.com/JulianI3/Cargo-Bot/files/13520768/flows-cargobot.json)
