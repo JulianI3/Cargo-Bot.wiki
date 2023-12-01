@@ -16,6 +16,7 @@ Creación de objetos especificos necesarios para manipular los servomotores.
 - **servo0:**  Objeto PWM.
 - **frec:**    Frecuencia del PWM se establece en 50 Hz (ciclos por segundo).
 - **duty_u16:**   Representa el 50% de ciclo de trabajo.
+
 - **Pin(26):** Selección de pin en la tarjeta, al cual se va a asociar el modulo PWM.
 
 ```python
@@ -56,3 +57,6 @@ for i in range(35,1,-1):                 # Bucle de movimiento entre 360° y 0°
     sleep(0.05)                        
 ```
 _Dependiendo el servomotor su rango de acción se vera afectado_.
+
+# Implementación de interfaz node-red
+[flows-cargobot.json](https://github.com/JulianI3/Cargo-Bot/files/13520768/flows-cargobot.json)
