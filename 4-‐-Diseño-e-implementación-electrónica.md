@@ -9,11 +9,12 @@ _En sus comienzos el proyecto estaba siendo desarrollado en C++_
 # Diseño PCB en KiCad
 
 ## Diseño esquemático
-![pcb-schematic-cargobot](https://github.com/JulianI3/Cargo-Bot/assets/133937650/ca9c1523-f2fc-4524-9107-5cc322578894)
+![pcb-schematic-cargobot](https://github.com/JulianI3/Cargo-Bot/assets/133937650/264e19fd-730f-4193-8237-642126f0e5fd)
 [cargobot-schematic.pdf](https://github.com/JulianI3/Cargo-Bot/files/13516580/cargobot-schematic.pdf)
 
 ## Diseño de PCB layout
-![pcb-cargobot](https://github.com/JulianI3/Cargo-Bot/assets/133937650/aba3d447-1cfc-4847-9858-715b2157635d)
+![pcb-cargobot](https://github.com/JulianI3/Cargo-Bot/assets/133937650/aa991032-cef9-4efb-bd62-a8426b32a45c)
+
 [cargobot-pcb.pdf](https://github.com/JulianI3/Cargo-Bot/files/13516599/cargobot-pcb.pdf)
 
 ## Diseño final PCB 3D
