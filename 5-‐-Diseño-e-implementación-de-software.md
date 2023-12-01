@@ -1,4 +1,5 @@
-# Diagramas de flujo
+# Diagrama de flujo
+![cargobot servo diagrama de flujo](https://github.com/JulianI3/Cargo-Bot/assets/133937650/6209b382-e0a7-49a5-be5b-3bc9dc30bf5f)
 
 
 # Prueba de sensores y actuadores
