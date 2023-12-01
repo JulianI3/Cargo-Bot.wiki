@@ -14,5 +14,6 @@ El uso de espacios no adaptados para la diversidad de necesidades motrices puede
 ![POSTERCARGOBOT_DIAZ_ARIAS_page-0001](https://github.com/JulianI3/Cargo-Bot/assets/133937650/1cc271f1-dc20-4c98-ba02-c83501106de7)
 
 ## Banner
+![Banner horizontal cargobot](https://github.com/JulianI3/Cargo-Bot/assets/133937650/2ed8593d-2174-40c9-a9da-6a93d93fdf2e)
 
 ## Video
