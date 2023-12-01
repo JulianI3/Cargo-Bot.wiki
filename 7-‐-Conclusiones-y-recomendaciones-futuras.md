@@ -3,8 +3,8 @@ A través de este proyecto, hemos adquirido diversos conocimientos, como lo son 
 
 # Recomendaciones para trabajos futuros
 - []:
-- []:
-- [Julian Torres]: Mi recomendación para futuros proyectos es llevar a cabo una buena organización de las tareas, programando reuniones periódicas donde trabajemos juntos y asignemos actividades para realizar antes de la próxima reunión. Además, sería beneficioso revisar las actividades pendientes en grupo y buscar soluciones en caso de que se presenten problemas.
+- [Julián Benítez]: La organización del tiempo para el desarrollo de un proyecto es vital para su óptimo desarrollo, además, recomiendo para futuros proyectos tener no solo claro un cronograma que defina tiempos sino también un distribución paso a paso de los avances a seguir en el proyecto que permitan prever inconvenientes causados por el desorden el proyecto, reflejados en costos económicos, perdida de tiempo y un proyecto fallido.
+- [Julián Torres]: Mi recomendación para futuros proyectos es llevar a cabo una buena organización de las tareas, programando reuniones periódicas donde trabajemos juntos y asignemos actividades para realizar antes de la próxima reunión. Además, sería beneficioso revisar las actividades pendientes en grupo y buscar soluciones en caso de que se presenten problemas.
 
 # Referentes
 - Discapacidad. (2012, 4 julio). Nuevo brazo robot asistencial para silla de ruedas. Guía de la discapacidad. https://www.guiadisc.com/nuevo-brazo-robotasistencia-silla-ruedas.html
